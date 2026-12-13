@@ -45,7 +45,7 @@ Career switcher into security, with a hardware background (KAIST IDEC, 831 h of 
 
 ### Certifications
 
-RHCSA · AWS Advanced Networking – Specialty · AWS Data Engineer – Associate · AWS AI Practitioner · 정보처리기사 · CKA *(in progress)*
+RHCSA · AWS Advanced Networking – Specialty · AWS Data Engineer – Associate · AWS AI Practitioner · 정보처리기사 · CKS *(in progress)*
 
 ### Writing & contact
 
